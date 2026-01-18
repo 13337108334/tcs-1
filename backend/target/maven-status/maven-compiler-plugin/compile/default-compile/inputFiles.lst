@@ -1,0 +1,16 @@
+/Users/mac/Desktop/DM/tcs-1/backend/src/main/java/com/tcs/snake/mapper/GameRecordMapper.java
+/Users/mac/Desktop/DM/tcs-1/backend/src/main/java/com/tcs/snake/util/JwtUtil.java
+/Users/mac/Desktop/DM/tcs-1/backend/src/main/java/com/tcs/snake/config/JacksonConfig.java
+/Users/mac/Desktop/DM/tcs-1/backend/src/main/java/com/tcs/snake/service/GameRecordService.java
+/Users/mac/Desktop/DM/tcs-1/backend/src/main/java/com/tcs/snake/entity/User.java
+/Users/mac/Desktop/DM/tcs-1/backend/src/main/java/com/tcs/snake/controller/AuthController.java
+/Users/mac/Desktop/DM/tcs-1/backend/src/main/java/com/tcs/snake/filter/JwtAuthenticationFilter.java
+/Users/mac/Desktop/DM/tcs-1/backend/src/main/java/com/tcs/snake/controller/GameRecordController.java
+/Users/mac/Desktop/DM/tcs-1/backend/src/main/java/com/tcs/snake/SnakeApplication.java
+/Users/mac/Desktop/DM/tcs-1/backend/src/main/java/com/tcs/snake/config/RedisConfig.java
+/Users/mac/Desktop/DM/tcs-1/backend/src/main/java/com/tcs/snake/entity/GameRecord.java
+/Users/mac/Desktop/DM/tcs-1/backend/src/main/java/com/tcs/snake/mapper/UserMapper.java
+/Users/mac/Desktop/DM/tcs-1/backend/src/main/java/com/tcs/snake/config/SecurityConfig.java
+/Users/mac/Desktop/DM/tcs-1/backend/src/main/java/com/tcs/snake/service/impl/UserServiceImpl.java
+/Users/mac/Desktop/DM/tcs-1/backend/src/main/java/com/tcs/snake/service/impl/GameRecordServiceImpl.java
+/Users/mac/Desktop/DM/tcs-1/backend/src/main/java/com/tcs/snake/service/UserService.java

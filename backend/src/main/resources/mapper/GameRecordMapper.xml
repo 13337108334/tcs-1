@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.tcs.snake.mapper.GameRecordMapper">
+    <!-- 获取用户的游戏记录 -->
+    <select id="selectByUserId" resultType="com.tcs.snake.entity.GameRecord">
+        SELECT id, user_id, username, score, duration, game_mode, difficulty, snake_length, created_at
+        FROM game_record
+        WHERE user_id = #{userId}
+        ORDER BY created_at DESC
+        LIMIT #{limit}
+    </select>
+    
+    <!-- 获取全球排行榜 -->
+    <select id="selectGlobalRank" resultType="com.tcs.snake.entity.GameRecord">
+        SELECT id, user_id, username, score, duration, game_mode, difficulty, snake_length, created_at
+        FROM game_record
+        ORDER BY score DESC, duration ASC
+        LIMIT #{limit}
+    </select>
+    
+    <!-- 获取用户的最高分 -->
+    <select id="selectUserHighestScore" resultType="com.tcs.snake.entity.GameRecord">
+        SELECT id, user_id, username, score, duration, game_mode, difficulty, snake_length, created_at
+        FROM game_record
+        WHERE user_id = #{userId}
+        ORDER BY score DESC
+        LIMIT 1
+    </select>
+    
+    <!-- 获取每日排行榜 -->
+    <select id="selectDailyRank" resultType="com.tcs.snake.entity.GameRecord">
+        SELECT id, user_id, username, score, duration, game_mode, difficulty, snake_length, created_at
+        FROM game_record
+        WHERE DATE(created_at) = #{date}
+        ORDER BY score DESC, duration ASC
+        LIMIT #{limit}
+    </select>
+    
+    <!-- 获取每周排行榜 -->
+    <select id="selectWeeklyRank" resultType="com.tcs.snake.entity.GameRecord">
+        SELECT id, user_id, username, score, duration, game_mode, difficulty, snake_length, created_at
+        FROM game_record
+        WHERE created_at BETWEEN #{startDate} AND #{endDate}
+        ORDER BY score DESC, duration ASC
+        LIMIT #{limit}
+    </select>
+</mapper>
